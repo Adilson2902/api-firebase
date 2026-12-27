@@ -1,3 +1,31 @@
+# API Firebase do Imune Kids
+
+**TypeScript · Express · Firebase**
+
+A API reúne autenticação, operações no Firestore e Realtime Database, envio de mensagens e upload. Os controladores são separados por serviço e operação.
+
+## Por onde começar
+
+- [src/routes.ts](./src/routes.ts)
+- [src/controller/ReadFirestoreController.ts](./src/controller/ReadFirestoreController.ts)
+- [src/repositories/firebaseLoginRepository.ts](./src/repositories/firebaseLoginRepository.ts)
+- [apiary.apib](./apiary.apib)
+
+## Execução local
+
+```bash
+npm install
+npm run dev
+```
+
+## Como conferir
+
+Use credenciais próprias em ambiente de teste e registros fictícios. Confira as rotas implementadas antes de seguir os exemplos históricos. Comece por uma leitura e valide os limites de acesso antes de testar escrita ou envio.
+
+---
+
+## Documentação original
+
 <img style="border-radius: 50%;" src="https://github.com/ImuneKids/firebase-api/blob/main/imune%20desenvolvedores%20transparencia-01%201.png" width="300px;" alt=""/>
 
 # API Firebase - Imune Kids
